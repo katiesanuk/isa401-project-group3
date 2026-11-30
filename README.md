@@ -1,6 +1,6 @@
 # [Project Title]
 
-ISA 401 Final Project, Fall 2026, Team [number], Section [A or B]
+ISA 401 Final Project, Fall 2026, Team 3, Section A
 
 <!--
 How to use this template (delete this comment block once your team is set up):
@@ -51,8 +51,8 @@ LLM extraction from text).
 
 | Source | Link | Method | One row is | Code |
 |---|---|---|---|---|
-| [Wikipedia — Dancing with the Stars (U.S.) Season Cast Tables (Seasons 1–35)] | [[https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_1](through _season_35)] | [web scraping ] | [One celebrity contestant in one season (dwts_casts.csv)] | `markdowns/01_acquire.Rmd` |
-| [Wikipedia — Dancing with the Stars (U.S.) Season Weekly Scoring Tables (Seasons 1–35)] | [[https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_1](through _season_35)] | [web scraping ] | [One dance performance/score entry for a couple in a given week and season (dwts_weekly.csv) ] | [ ] |
+| [Wikipedia — Dancing with the Stars (U.S.) Season Cast Tables (Seasons 1–35)] | [[https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_1](through _season_35)] | [web scraping ] | [One celebrity contestant in one season (dwts_casts.csv)] | `isa401-project-group3/DWTS.Rmd` |
+| [Wikipedia — Dancing with the Stars (U.S.) Season Weekly Scoring Tables (Seasons 1–35)] | [[https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_1](through _season_35)] | [web scraping ] | [One dance performance/score entry for a couple in a given week and season (dwts_weekly.csv) ] | `isa401-project-group3/DWTS.Rmd` |
 | [Wikipedia — Individual Contestant Biography Pages (Infoboxes)] | [https://en.wikipedia.org/wiki/Trista_Sutter]| [web scraping ] | [Season 1 celebrity contestant's hometown (from) and age at season premiere (season_1_full) ] | [(data/processed/dwts_cast_and age_andbirthplace.Rmd)] |
 
 ## Pipeline
