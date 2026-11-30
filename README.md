@@ -29,7 +29,7 @@ Never commit API keys. Keep them in a .Renviron file in this folder (already in 
 
 | Member | What I built | Portfolio project entry |
 |---|---|---|
-| [First Last] | [for example: the API pulls and the merge] | [https://USERNAME.github.io/portfolio/#...] |
+| [Aashna Bhargava] | [Helped create the code for the age for each contestant at the start of the season, as well as worked on the age visuals for the winners and total contestants and worked on the Readme] | [https://USERNAME.github.io/portfolio/#...] |
 | [First Last] | [ ] | [ ] |
 | [First Last] | [ ] | [ ] |
 
@@ -53,7 +53,7 @@ LLM extraction from text).
 |---|---|---|---|---|
 | [Wikipedia — Dancing with the Stars (U.S.) Season Cast Tables (Seasons 1–35)] | [[https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_1](through _season_35)] | [web scraping ] | [One celebrity contestant in one season (dwts_casts.csv)] | `markdowns/01_acquire.Rmd` |
 | [Wikipedia — Dancing with the Stars (U.S.) Season Weekly Scoring Tables (Seasons 1–35)] | [[https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_1](through _season_35)] | [web scraping ] | [One dance performance/score entry for a couple in a given week and season (dwts_weekly.csv) ] | [ ] |
-| [Wikipedia — Individual Contestant Biography Pages (Infoboxes)] | [Individual celebrity Wikipedia URLs (wiki_url from Season 1 cast table)] | [web scraping ] | [One celebrity contestant's hometown (from) and age at season premiere (season_1_full) ] | [ ] |
+| [Wikipedia — Individual Contestant Biography Pages (Infoboxes)] | [https://en.wikipedia.org/wiki/Trista_Sutter]| [web scraping ] | [Season 1 celebrity contestant's hometown (from) and age at season premiere (season_1_full) ] | [(data/processed/dwts_cast_and age_andbirthplace.Rmd)] |
 
 ## Pipeline
 
