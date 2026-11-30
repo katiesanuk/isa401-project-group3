@@ -85,12 +85,16 @@ Raw files go in `data/raw/`; the cleaned and merged files go in `data/processed/
 
 - Casts
 
-  - One row is: [ ]
-  - Rows and columns: [ ]
+  - One row is: [ the celebrity, and their profession along with how they placed in their season and their age when on the show]
+  - Rows and columns: [ 438 rows, 5 columns]
 
 | Column | Type | Description | Source |
-|--------|------|-------------|--------|
-| [ ]    | [ ]  | [ ]         | [ ]    |
+|----------------|----------------|------------------------|----------------|
+| Celebrity Name | String / Character (Nominal) | Full name of the celebrity contestant. | Web scraped from [https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_#] |
+| Profession | String / Character (Nominal) | Occupation, background, or nobility title that brought them onto the show. | Web scraped from [https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_#] |
+| Placement | String / Factor (Ordinal) | Final rank or outcome on the show (e.g., 1st, 2nd, 3rd, Eliminated). | Web scraped from [https://en.wikipedia.org/wiki/List_of_Dancing_with_the_Stars_(American_TV_series)_competitors] |
+| Age on the Show | Integer / Numeric (Quantitative Ratio) | Age of the celebrity contestant at the time they competed on the show. | Web scraped from [https://en.wikipedia.org/wiki/NAME] |
+| Season | Integer (Ordinal) | The season number of Dancing with the Stars in which the contestant competed. | Web scraped from [https://en.wikipedia.org/wiki/List_of_Dancing_with_the_Stars_(American_TV_series)_competitors] |
 
 - Weekly
   - One row is: [ ]
@@ -114,5 +118,4 @@ The observations that break an expected rule (impossible values, duplicates, inv
 
 ## Limitations
 
-[The dataset can't answer how popular each celebrity was, as social media growth from the start of the show to the end was data we couldn't grab. Also if there were any errors or aspects of an episode that swayed the voting were outside factors that we couldn't add to our data.]
-[Assumptions, gaps in the data, and what the dataset cannot answer.]
+[The dataset can't answer how popular each celebrity was, as social media growth from the start of the show to the end was data we couldn't grab. Also if there were any errors or aspects of an episode that swayed the voting were outside factors that we couldn't add to our data.] [Assumptions, gaps in the data, and what the dataset cannot answer.]
