@@ -102,7 +102,7 @@ Raw files go in `data/raw/`; the cleaned and merged files go in `data/processed/
 
 ## Data Issues and How We Handled Them
 
-[Missing values, inconsistent formats, duplicate records, mismatched keys: what you found and what you did.]
+[When finding the information on where they were born, some of the formats on wikapedia said "born" and then others said "grew up", so I had to edit the code to include both formats. Similarly, with the age, we wanted the age the celebrity was when they were on the show, not they age they are now, so we had to subtract their current age from the show air date to get the actual age. There was a season where they brought back the winners from past season, so we made sure to only include each name of the celebrity once, as to not skew the data or have duplicates when talking about professions.]
 
 ## Validation Table
 
@@ -114,4 +114,5 @@ The observations that break an expected rule (impossible values, duplicates, inv
 
 ## Limitations
 
+[The dataset can't answer how popular each celebrity was, as social media growth from the start of the show to the end was data we couldn't grab. Also if there were any errors or aspects of an episode that swayed the voting were outside factors that we couldn't add to our data.]
 [Assumptions, gaps in the data, and what the dataset cannot answer.]
