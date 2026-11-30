@@ -93,7 +93,7 @@ Raw files go in `data/raw/`; the cleaned and merged files go in `data/processed/
 | Celebrity Name | String / Character (Nominal) | Full name of the celebrity contestant. | Web scraped from [https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_#] |
 | Profession | String / Character (Nominal) | Occupation, background, or nobility title that brought them onto the show. | Web scraped from [https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_#] |
 | Placement | String / Factor (Ordinal) | Final rank or outcome on the show (e.g., 1st, 2nd, 3rd, Eliminated). | Web scraped from [https://en.wikipedia.org/wiki/List_of_Dancing_with_the_Stars_(American_TV_series)_competitors] |
-| Age on the Show | Integer / Numeric (Quantitative Ratio) | Age of the celebrity contestant at the time they competed on the show. | Web scraped from [https://en.wikipedia.org/wiki/NAME] |
+| Age on the Show | Integer / Numeric (Quantitative Ratio) | Age of the celebrity contestant at the time they competed on the show. | Web scraped from [https://en.wikipedia.org/wiki/ NAME#] |
 | Season | Integer (Ordinal) | The season number of Dancing with the Stars in which the contestant competed. | Web scraped from [https://en.wikipedia.org/wiki/List_of_Dancing_with_the_Stars_(American_TV_series)_competitors] |
 
 - Weekly
@@ -106,7 +106,7 @@ Raw files go in `data/raw/`; the cleaned and merged files go in `data/processed/
 
 ## Data Issues and How We Handled Them
 
-[When finding the information on where they were born, some of the formats on wikapedia said "born" and then others said "grew up", so I had to edit the code to include both formats. Similarly, with the age, we wanted the age the celebrity was when they were on the show, not they age they are now, so we had to subtract their current age from the show air date to get the actual age. There was a season where they brought back the winners from past season, so we made sure to only include each name of the celebrity once, as to not skew the data or have duplicates when talking about professions.]
+[When finding the information on where they were born, some of the formats on Wikipedia said "born" and then others said "grew up", so I had to edit the code to include both formats. Similarly, for age, we wanted the celebrity's age when they were on the show, not their current age, so we subtracted their current age from the show air date to get the actual age. There was a season where they brought back the winners from past seasons, so we made sure to only include each name of the celebrity once, so as not to skew the data or have duplicates when talking about professions.]
 
 ## Validation Table
 
