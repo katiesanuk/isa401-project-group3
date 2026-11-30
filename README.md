@@ -41,9 +41,15 @@ Each member adds this project to their own portfolio site, in their own words, w
 
 **How do celebrity characteristics and competition factors influence performance and overall success on Dancing with the stars?**
 
-- How does dance style impact 
--
-- 
+- How does dance style impact score
+
+- How does the celebrity’s profession influence their final placement?
+
+  - Do certain professions tend to do better than others?
+
+- Do certain pros tend to place better than others consistently
+
+- How does the celebrities age impact their chances of winning?
 
 ## Data Sources
 
@@ -75,9 +81,20 @@ Raw files go in `data/raw/`; the cleaned and merged files go in `data/processed/
 
 ## The Final Dataset
 
-- File: `data/processed/[name].csv`
-- One row is: [ ]
-- Rows and columns: [ ]
+- File[s]: `data/processed/[dwts_casts].csv`, `data/processed/[dwts_weekly].csv`
+
+- Casts
+
+  - One row is: [ ]
+  - Rows and columns: [ ]
+
+| Column | Type | Description | Source |
+|--------|------|-------------|--------|
+| [ ]    | [ ]  | [ ]         | [ ]    |
+
+- Weekly
+  - One row is: [ ]
+  - Rows and columns: [ ]
 
 | Column | Type | Description | Source |
 |--------|------|-------------|--------|
