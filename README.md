@@ -1,7 +1,8 @@
 # [Project Title]
 
-ISA 401 Final Project, Fall 2026, Team [number], Section [A or B]
+ISA 401 Final Project, Fall 2026, Team 3, Section A
 
+```{=html}
 <!--
 How to use this template (delete this comment block once your team is set up):
 
@@ -16,86 +17,105 @@ How to use this template (delete this comment block once your team is set up):
 
 Never commit API keys. Keep them in a .Renviron file in this folder (already in .gitignore).
 -->
+```
 
 ## Submission
 
-| Item | Link |
-|---|---|
-| Dashboard (Tableau Public or Power BI) | [link] |
+| Item                                                | Link   |
+|-----------------------------------------------------|--------|
+| Dashboard (Tableau Public or Power BI)              | [link] |
 | Recorded technical presentation (YouTube, unlisted) | [link] |
-| This repository | [link] |
+| This repository                                     | [link] |
 
 ## Team
 
 | Member | What I built | Portfolio project entry |
-|---|---|---|
-| [First Last] | [for example: the API pulls and the merge] | [https://USERNAME.github.io/portfolio/#...] |
+|------------------------|------------------------|------------------------|
+| [Aashna Bhargava] | [Helped create the code for the age for each contestant at the start of the season, as well as worked on the age visuals for the winners and total contestants and worked on the Readme] | [<https://USERNAME.github.io/portfolio/#>...] |
 | [First Last] | [ ] | [ ] |
 | [First Last] | [ ] | [ ] |
 
-Each member adds this project to their own portfolio site, in their own words, with a link
-back to this repository and the dashboard, and updates the Skills section of their portfolio
-and of their `business_intelligence` README with skills they used in this project.
+Each member adds this project to their own portfolio site, in their own words, with a link back to this repository and the dashboard, and updates the Skills section of their portfolio and of their `business_intelligence` README with skills they used in this project.
 
 ## The Question
 
-##FILLER
-How much of a celebrity's final placement and average judge score is driven by their assigned professional dancer
+**How do celebrity characteristics and competition factors influence performance and overall success on Dancing with the stars?**
 
-[Why it matters, and what makes it interesting or new compared with analyzing an existing dataset.]
+- How does dance style impact score
+
+- How does the celebrity’s profession influence their final placement?
+
+  - Do certain professions tend to do better than others?
+
+- Do certain pros tend to place better than others consistently
+
+- How does the celebrities age impact their chances of winning?
 
 ## Data Sources
 
-At least three real-world sources, collected with at least two methods (web scraping, API,
-LLM extraction from text).
+At least three real-world sources, collected with at least two methods (web scraping, API, LLM extraction from text).
 
 | Source | Link | Method | One row is | Code |
-|---|---|---|---|---|
-| [Wikipedia — Dancing with the Stars (U.S.) Season Cast Tables (Seasons 1–35)] | [[https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_1](through _season_35)] | [web scraping ] | [One celebrity contestant in one season (dwts_casts.csv)] | `markdowns/01_acquire.Rmd` |
-| [Wikipedia — Dancing with the Stars (U.S.) Season Weekly Scoring Tables (Seasons 1–35)] | [[https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_1](through _season_35)] | [web scraping ] | [One dance performance/score entry for a couple in a given week and season (dwts_weekly.csv) ] | [ ] |
-| [Wikipedia — Individual Contestant Biography Pages (Infoboxes)] | [Individual celebrity Wikipedia URLs (wiki_url from Season 1 cast table)] | [web scraping ] | [One celebrity contestant's hometown (from) and age at season premiere (season_1_full) ] | [ ] |
+|---------------|---------------|---------------|---------------|---------------|
+| [Wikipedia — Dancing with the Stars (U.S.) Season Cast Tables (Seasons 1–35)] | [[https://en.wikipedia.org/wiki/Dancing_with_the_Stars\_(American_TV_series)\_season_1](through%20_season_35)] | [web scraping ] | [One celebrity contestant in one season (dwts_casts.csv)] | `isa401-project-group3/DWTS.Rmd` |
+| [Wikipedia — Dancing with the Stars (U.S.) Season Weekly Scoring Tables (Seasons 1–35)] | [[https://en.wikipedia.org/wiki/Dancing_with_the_Stars\_(American_TV_series)\_season_1](through%20_season_35)] | [web scraping ] | [One dance performance/score entry for a couple in a given week and season (dwts_weekly.csv) ] | `isa401-project-group3/DWTS.Rmd` |
+| [Wikipedia — Individual Contestant Biography Pages (Infoboxes)] | [<https://en.wikipedia.org/wiki/Trista_Sutter>] | [web scraping ] | [Season 1 celebrity contestant's hometown (from) and age at season premiere (season_1_full) ] | [(data/processed/dwts_cast_and age_andbirthplace.Rmd)] |
 
 ## Pipeline
 
-| Step | File | What it does |
-|---|---|---|
-| 1. Acquire | `markdowns/01_acquire.Rmd` | [ ] |
-| 2. Clean and transform | `markdowns/02_clean.Rmd` | [ ] |
-| 3. Merge | `markdowns/03_merge.Rmd` | [ ] |
-| 4. Validate and summarize | `markdowns/04_validate.Rmd` | [ ] |
+| Step                       | File                        | What it does |
+|----------------------------|-----------------------------|--------------|
+| 1\. Acquire                | `markdowns/01_acquire.Rmd`  | [ ]          |
+| 2\. Clean and transform    | `markdowns/02_clean.Rmd`    | [ ]          |
+| 3\. Merge                  | `markdowns/03_merge.Rmd`    | [ ]          |
+| 4\. Validate and summarize | `markdowns/04_validate.Rmd` | [ ]          |
 
 Raw files go in `data/raw/`; the cleaned and merged files go in `data/processed/`.
 
 ## How to Reproduce
 
-1. R version: [4.x.x]. Packages: [list them, or point to the setup chunk that installs them].
-2. API keys: create a `.Renviron` file in this folder with these names (values are your own):
-   - `[KEY_NAME]=`
-3. Knit the four files in `markdowns/` in order, 01 to 04.
+1.  R version: [4.x.x]. Packages: [list them, or point to the setup chunk that installs them].
+2.  API keys: create a `.Renviron` file in this folder with these names (values are your own):
+    - `[KEY_NAME]=`
+3.  Knit the four files in `markdowns/` in order, 01 to 04.
 
 ## The Final Dataset
 
-- File: `data/processed/[name].csv`
-- One row is: [ ]
-- Rows and columns: [ ]
+- File[s]: `data/processed/[dwts_casts].csv`, `data/processed/[dwts_weekly].csv`
+
+- Casts
+
+  - One row is: [ the celebrity, and their profession along with how they placed in their season and their age when on the show]
+  - Rows and columns: [ 438 rows, 5 columns]
 
 | Column | Type | Description | Source |
-|---|---|---|---|
-| [ ] | [ ] | [ ] | [ ] |
+|----------------|----------------|------------------------|----------------|
+| Celebrity Name | String / Character (Nominal) | Full name of the celebrity contestant. | Web scraped from [https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_#] |
+| Profession | String / Character (Nominal) | Occupation, background, or nobility title that brought them onto the show. | Web scraped from [https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_#] |
+| Placement | String / Factor (Ordinal) | Final rank or outcome on the show (e.g., 1st, 2nd, 3rd, Eliminated). | Web scraped from [https://en.wikipedia.org/wiki/List_of_Dancing_with_the_Stars_(American_TV_series)_competitors] |
+| Age on the Show | Integer / Numeric (Quantitative Ratio) | Age of the celebrity contestant at the time they competed on the show. | Web scraped from [https://en.wikipedia.org/wiki/ NAME#] |
+| Season | Integer (Ordinal) | The season number of Dancing with the Stars in which the contestant competed. | Web scraped from [https://en.wikipedia.org/wiki/List_of_Dancing_with_the_Stars_(American_TV_series)_competitors] |
+
+- Weekly
+  - One row is: [ ]
+  - Rows and columns: [ ]
+
+| Column | Type | Description | Source |
+|--------|------|-------------|--------|
+| [ ]    | [ ]  | [ ]         | [ ]    |
 
 ## Data Issues and How We Handled Them
 
-[Missing values, inconsistent formats, duplicate records, mismatched keys: what you found and what you did.]
+[When finding the information on where they were born, some of the formats on Wikipedia said "born" and then others said "grew up", so I had to edit the code to include both formats. Similarly, for age, we wanted the celebrity's age when they were on the show, not their current age, so we subtracted their current age from the show air date to get the actual age. There was a season where they brought back the winners from past seasons, so we made sure to only include each name of the celebrity once, so as not to skew the data or have duplicates when talking about professions.]
 
 ## Validation Table
 
-The observations that break an expected rule (impossible values, duplicates, invalid labels or
-codes, failed joins). Produced in `markdowns/04_validate.Rmd`.
+The observations that break an expected rule (impossible values, duplicates, invalid labels or codes, failed joins). Produced in `markdowns/04_validate.Rmd`.
 
 | Rule | Rows that break it | What we did |
-|---|---|---|
-| [ ] | [ ] | [ ] |
+|------|--------------------|-------------|
+| [ ]  | [ ]                | [ ]         |
 
 ## Limitations
 
-[Assumptions, gaps in the data, and what the dataset cannot answer.]
+[The dataset can't answer how popular each celebrity was, as social media growth from the start of the show to the end was data we couldn't grab. Also if there were any errors or aspects of an episode that swayed the voting were outside factors that we couldn't add to our data.] [Assumptions, gaps in the data, and what the dataset cannot answer.]
