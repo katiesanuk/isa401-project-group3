@@ -1,4 +1,4 @@
-# [Project Title]
+# Dancing With The Stars 
 
 ISA 401 Final Project, Fall 2026, Team 3, Section A
 
@@ -60,28 +60,28 @@ At least three real-world sources, collected with at least two methods (web scra
 | [Wikipedia — Dancing with the Stars (U.S.) Season Cast Tables (Seasons 1–35)] | [[https://en.wikipedia.org/wiki/Dancing_with_the_Stars\_(American_TV_series)\_season_1](through%20_season_35)] | [web scraping ] | [One celebrity contestant in one season (dwts_casts.csv)] | `isa401-project-group3/DWTS.Rmd` |
 | [Wikipedia — Dancing with the Stars (U.S.) Season Weekly Scoring Tables (Seasons 1–35)] | [[https://en.wikipedia.org/wiki/Dancing_with_the_Stars\_(American_TV_series)\_season_1](through%20_season_35)] | [web scraping ] | [One dance performance/score entry for a couple in a given week and season (dwts_weekly.csv) ] | `isa401-project-group3/DWTS.Rmd` |
 | [Wikipedia — Individual Contestant Biography Pages (Infoboxes)] | [<https://en.wikipedia.org/wiki/Trista_Sutter>] | [web scraping ] | [Season 1 celebrity contestant's hometown (from) and age at season premiere (season_1_full) ] | [(data/processed/dwts_cast_and age_andbirthplace.Rmd)] |
+| [Wikipedia — MediaWiki Action API (`opensearch` module)] | [<https://en.wikipedia.org/w/api.php?action=opensearch>] | [REST API (`httr` + `jsonlite`)] | [One fallback search query returning the top matching Wikipedia article URL when a direct celebrity URL slug fails] | `isa401-project-group3/DWTS.Rmd` |
 
 ## Pipeline
 
-| Step                       | File                        | What it does |
+| Step                       | File and Header             | What it does |
 |----------------------------|-----------------------------|--------------|
-| 1\. Acquire                | `markdowns/01_acquire.Rmd`  | [ ]          |
-| 2\. Clean and transform    | `markdowns/02_clean.Rmd`    | [ ]          |
-| 3\. Merge                  | `markdowns/03_merge.Rmd`    | [ ]          |
-| 4\. Validate and summarize | `markdowns/04_validate.Rmd` | [ ]          |
+| 1\. Acquire | `isa401-project-group3/DWTS.Rmd`<br>• `1. ACQUIRE` (Season Cast & Weekly Score Pulls)<br>• `1. ACQUIRE - Part B: Celebrity Birth Dates` (Biography Page & OpenSearch API Birth-Date Lookups) | Scrapes Wikipedia season pages (Seasons 1–35) for cast rosters and weekly scoring tables (`rvest`/`httr`), queries individual celebrity biography pages (`span.bday`) with MediaWiki OpenSearch API fallback (`jsonlite`), and exports raw tables (`dwts_casts_raw.csv`, `dwts_weekly_raw.csv`, `raw_bday_lookup.csv`) to `data/raw/`. |
+| 2\. Clean and transform | `isa401-project-group3/DWTS.Rmd`<br>• `2. CLEAN AND TRANSFORM - Part A: Season Tables` (Cast & Weekly Table Standardization)<br>• `2. CLEAN AND TRANSFORM - Part B: Birth Date Parsing` (Birth-Date Formatting) | Standardizes dynamic column names across seasons, strips footnote brackets, separates couple names into celebrity and pro columns, combines multi-column judge scores, and parses raw birth-date strings into standard `Date` objects (`lubridate::ymd`). |
+| 3\. Merge | `isa401-project-group3/DWTS.Rmd`<br>• `3. MERGE - Join Casts + Birth Dates & Calculate Age` | Joins cleaned cast records (`dwts_casts_raw`) with parsed celebrity birth dates (`bday_lookup`), extracts elimination/finale status dates to impute season start dates, calculates contestant age at premiere (`age_on_show`), and exports final datasets (`dwts_casts.csv`, `dwts_weekly.csv`) to `data/processed/`. |
+| 4\. Validate and summarize | `isa401-project-group3/DWTS.Rmd`<br>• `4. VALIDATE AND SUMMARIZE - Season Coverage Check` | Verifies full season coverage (`35 of 35` seasons captured for both casts and weekly tables) and prints warnings if any season fails to match expected cast or scoring tables. |
 
 Raw files go in `data/raw/`; the cleaned and merged files go in `data/processed/`.
 
 ## How to Reproduce
 
-1.  R version: [4.x.x]. Packages: [list them, or point to the setup chunk that installs them].
-2.  API keys: create a `.Renviron` file in this folder with these names (values are your own):
-    - `[KEY_NAME]=`
-3.  Knit the four files in `markdowns/` in order, 01 to 04.
+1. **R version & packages:** R version `4.6.1 (2026-06-24 ucrt)`. Required packages (loaded in the setup chunk of `DWTS.Rmd`): `rvest`, `httr`, `jsonlite`, `dplyr`, `stringr`, `tidyr`, and `lubridate`.
+2. **API keys:** None required — all data is scraped from public Wikipedia pages (`rvest`/`httr`) and queried via Wikipedia's open MediaWiki OpenSearch API (`jsonlite`), so no `.Renviron` file or authentication key is needed.
+3. **Run & knit:** Open `isa401-project-group3/DWTS.Rmd` in RStudio and click **Knit** (or run all chunks sequentially from top to bottom). The script automatically creates `data/raw/` and `data/processed/` and outputs the final cleaned datasets (`dwts_casts.csv` and `dwts_weekly.csv`) ready for Tableau.
 
 ## The Final Dataset
 
-- File[s]: `data/processed/[dwts_casts].csv`, `data/processed/[dwts_weekly].csv`
+- File[s]: `data/[dwts_casts].csv`, `data/[dwts_weekly].csv`
 
 - Casts
 
@@ -124,7 +124,7 @@ The observations that break an expected rule (impossible values, duplicates, inv
 
 | Rule | Rows that break it | What we did |
 |------|--------------------|-------------|
-| [ ]  | [ ]                | [ ]         |
+| **Failed birth-date join (`age_on_show` cannot be `NA`)** | **45 of 437 rows** had `NA` for `age_on_show` after scraping: all **13 Season 15 All-Stars contestants** (e.g., `Pamela AndersonSeason 10`, `Joey FatoneSeason 4`, `Shawn JohnsonSeason 8`) because Wikipedia appended their prior season to the `Celebrity` string, plus **32 contestants** across other seasons whose biography pages lacked a `<span class="bday">` element or failed OpenSearch matching (e.g., `Kenny Mayne`, `George Hamilton`, `Brandy`, `The Situation`, `William Levy`, `Charlie White`, `Amber Glenn`). | Manually looked up each of the 45 contestants' birth dates from Wikipedia/public records, calculated their exact age at season premiere, and populated `age_on_show` in `dwts_casts_final.csv` (`0` missing values remaining; valid range `14`–`82`). |
 
 ## Limitations
 
