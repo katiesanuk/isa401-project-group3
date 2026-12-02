@@ -75,14 +75,13 @@ Raw files go in `data/raw/`; the cleaned and merged files go in `data/processed/
 
 ## How to Reproduce
 
-1.  R version: [4.x.x]. Packages: [list them, or point to the setup chunk that installs them].
-2.  API keys: create a `.Renviron` file in this folder with these names (values are your own):
-    - `[KEY_NAME]=`
-3.  Knit the four files in `markdowns/` in order, 01 to 04.
+1. **R version & packages:** R version `4.6.1 (2026-06-24 ucrt)`. Required packages (loaded in the setup chunk of `DWTS.Rmd`): `rvest`, `httr`, `jsonlite`, `dplyr`, `stringr`, `tidyr`, and `lubridate`.
+2. **API keys:** None required — all data is scraped from public Wikipedia pages (`rvest`/`httr`) and queried via Wikipedia's open MediaWiki OpenSearch API (`jsonlite`), so no `.Renviron` file or authentication key is needed.
+3. **Run & knit:** Open `isa401-project-group3/DWTS.Rmd` in RStudio and click **Knit** (or run all chunks sequentially from top to bottom). The script automatically creates `data/raw/` and `data/processed/` and outputs the final cleaned datasets (`dwts_casts.csv` and `dwts_weekly.csv`) ready for Tableau.
 
 ## The Final Dataset
 
-- File[s]: `data/processed/[dwts_casts].csv`, `data/processed/[dwts_weekly].csv`
+- File[s]: `data/[dwts_casts].csv`, `data/[dwts_weekly].csv`
 
 - Casts
 
@@ -125,7 +124,7 @@ The observations that break an expected rule (impossible values, duplicates, inv
 
 | Rule | Rows that break it | What we did |
 |------|--------------------|-------------|
-| [ ]  | [ ]                | [ ]         |
+| **Failed birth-date join (`age_on_show` cannot be `NA`)** | **45 of 437 rows** had `NA` for `age_on_show` after scraping: all **13 Season 15 All-Stars contestants** (e.g., `Pamela AndersonSeason 10`, `Joey FatoneSeason 4`, `Shawn JohnsonSeason 8`) because Wikipedia appended their prior season to the `Celebrity` string, plus **32 contestants** across other seasons whose biography pages lacked a `<span class="bday">` element or failed OpenSearch matching (e.g., `Kenny Mayne`, `George Hamilton`, `Brandy`, `The Situation`, `William Levy`, `Charlie White`, `Amber Glenn`). | Manually looked up each of the 45 contestants' birth dates from Wikipedia/public records, calculated their exact age at season premiere, and populated `age_on_show` in `dwts_casts_final.csv` (`0` missing values remaining; valid range `14`–`82`). |
 
 ## Limitations
 
