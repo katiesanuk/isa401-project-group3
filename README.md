@@ -89,20 +89,30 @@ Raw files go in `data/raw/`; the cleaned and merged files go in `data/processed/
   - Rows and columns: [ 438 rows, 5 columns]
 
 | Column | Type | Description | Source |
-|----------------|----------------|------------------------|----------------|
-| Celebrity Name | String / Character (Nominal) | Full name of the celebrity contestant. | Web scraped from [https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_#] |
-| Profession | String / Character (Nominal) | Occupation, background, or nobility title that brought them onto the show. | Web scraped from [https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_#] |
-| Placement | String / Factor (Ordinal) | Final rank or outcome on the show (e.g., 1st, 2nd, 3rd, Eliminated). | Web scraped from [https://en.wikipedia.org/wiki/List_of_Dancing_with_the_Stars_(American_TV_series)_competitors] |
-| Age on the Show | Integer / Numeric (Quantitative Ratio) | Age of the celebrity contestant at the time they competed on the show. | Web scraped from [https://en.wikipedia.org/wiki/ NAME#] |
-| Season | Integer (Ordinal) | The season number of Dancing with the Stars in which the contestant competed. | Web scraped from [https://en.wikipedia.org/wiki/List_of_Dancing_with_the_Stars_(American_TV_series)_competitors] |
+|-----------------|-----------------|----------------------|-----------------|
+| Celebrity Name | String / Character (Nominal) | First name of the celebrity contestant. | Web scraped from [[https://en.wikipedia.org/wiki/Dancing_with_the_Stars\_(American_TV_series)\_season_1](https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_1){.uri}] |
+| Profession | String / Character (Nominal) | Occupation, background, or nobility title that brought them onto the show. | Web scraped from [[https://en.wikipedia.org/wiki/Dancing_with_the_Stars\_(American_TV_series)\_season_1](https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_1){.uri}] |
+| Placement | String / Factor (Ordinal) | Final rank or outcome on the show (e.g., 1st, 2nd, 3rd, Eliminated). | Web scraped from [[https://en.wikipedia.org/wiki/List_of_Dancing_with_the_Stars\_(American_TV_series)\_competitors](https://en.wikipedia.org/wiki/List_of_Dancing_with_the_Stars_(American_TV_series)_competitors){.uri}] |
+| Age on the Show | Integer / Numeric (Quantitative Ratio) | Age of the celebrity contestant at the time they competed on the show. | Web scraped from [<https://en.wikipedia.org/wiki/Carrie_Ann_Inaba> ] |
+| Season | Integer (Ordinal) | The season number of Dancing with the Stars in which the contestant competed. | Web scraped from [[https://en.wikipedia.org/wiki/List_of_Dancing_with_the_Stars\_(American_TV_series)\_competitors](https://en.wikipedia.org/wiki/List_of_Dancing_with_the_Stars_(American_TV_series)_competitors){.uri}] |
+
+**The links in the data above is just focused on season one, but its a similar link for the different seasons and names**
 
 - Weekly
-  - One row is: [ ]
-  - Rows and columns: [ ]
+  - One row is: [A single dance routine performed by a celebrity couple in a specific week of a season ]
+  - Rows and columns: [ 3693 rows, 7 columns]
 
 | Column | Type | Description | Source |
-|--------|------|-------------|--------|
-| [ ]    | [ ]  | [ ]         | [ ]    |
+|----------------|----------------|------------------------|----------------|
+| Celebrity Name | String / Character (Nominal) | Full name of the celebrity contestant. | Web scraped from [[https://en.wikipedia.org/wiki/List_of_Dancing_with_the_Stars\_(American_TV_series)\_competitors](https://en.wikipedia.org/wiki/List_of_Dancing_with_the_Stars_(American_TV_series)_competitors){.uri}] |
+| Professional Dancer Name | String / Character (Nominal) | First name of the professional dance partner. | Web scraped from [[https://en.wikipedia.org/wiki/List_of_Dancing_with_the_Stars\_(American_TV_series)\_competitors](https://en.wikipedia.org/wiki/List_of_Dancing_with_the_Stars_(American_TV_series)_competitors){.uri}] |
+| Score | Integer / Numeric (Quantitative Ratio) | Total numerical score awarded by the judges for that week's performance. | Web scraped from [[https://en.wikipedia.org/wiki/Dancing_with_the_Stars\_(American_TV_series)\_season_1#Week_1](https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_1#Week_1){.uri}] |
+| Dance Style | String / Character (Nominal) | The specific category or style of dance performed (e.g., Cha-Cha, Tango, Samba). | Web scraped from [[https://en.wikipedia.org/wiki/Dancing_with_the_Stars\_(American_TV_series)\_season_1#Week_1](https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_1#Week_1){.uri}] |
+| Season | Integer (Ordinal) | The season number of Dancing with the Stars. | Web scraped from [[https://en.wikipedia.org/wiki/Dancing_with_the_Stars\_(American_TV_series)\_season_1](https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_1){.uri}] |
+| Week | Integer (Ordinal) | The week number within the season (e.g., Week 1, Week 2). | Web scraped from [[https://en.wikipedia.org/wiki/Dancing_with_the_Stars\_(American_TV_series)\_season_1#Week_1](https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_1#Week_1){.uri}] |
+| Result | String / Factor (Ordinal / Nominal) | The elimination status or outcome for the couple that week (e.g., Safe, Bottom 2, Eliminated). | Web scraped from [[https://en.wikipedia.org/wiki/Dancing_with_the_Stars\_(American_TV_series)\_season_1](https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_1){.uri}] |
+
+**The links in the data above is just focused on season one, but its a similar link for the different season/weeks**
 
 ## Data Issues and How We Handled Them
 
