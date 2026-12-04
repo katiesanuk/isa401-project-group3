@@ -81,7 +81,7 @@ Raw files go in `data/raw/`; the cleaned and merged files go in `data/processed/
 
 ## The Final Dataset
 
-- File[s]: `data/[dwts_casts].csv`, `data/[dwts_weekly].csv`
+- File[s]: `data/[dwts_casts_final].csv`, `data/[dwts_weekly_final].csv`
 
 - Casts
 
@@ -116,7 +116,7 @@ Raw files go in `data/raw/`; the cleaned and merged files go in `data/processed/
 
 ## Data Issues and How We Handled Them
 
-[When finding the information on where they were born, some of the formats on Wikipedia said "born" and then others said "grew up", so I had to edit the code to include both formats. Similarly, for age, we wanted the celebrity's age when they were on the show, not their current age, so we subtracted their current age from the show air date to get the actual age. There was a season where they brought back the winners from past seasons, so we made sure to only include each name of the celebrity once, so as not to skew the data or have duplicates when talking about professions.]
+When finding the information on where they were born, some of the formats on Wikipedia said "born" and then others said "grew up", so I had to edit the code to include both formats. Similarly, for age, we wanted the celebrity's age when they were on the show, not their current age, so we subtracted their current age from the show air date to get the actual age. There was a season where they brought back the winners from past seasons, so we made sure to only include each name of the celebrity once, so as not to skew the data or have duplicates when talking about professions.
 
 ## Validation Table
 
@@ -128,4 +128,4 @@ The observations that break an expected rule (impossible values, duplicates, inv
 
 ## Limitations
 
-[The dataset can't answer how popular each celebrity was, as social media growth from the start of the show to the end was data we couldn't grab. Also if there were any errors or aspects of an episode that swayed the voting were outside factors that we couldn't add to our data.] [Assumptions, gaps in the data, and what the dataset cannot answer.]
+The dataset can't answer how popular each celebrity was, as social media growth from the start of the show to the end was data we couldn't grab. Also if there were any errors or aspects of an episode that swayed the voting were outside factors that we couldn't add to our data.] [Assumptions, gaps in the data, and what the dataset cannot answer.
