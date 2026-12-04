@@ -23,7 +23,7 @@ Never commit API keys. Keep them in a .Renviron file in this folder (already in 
 
 | Item                                                | Link   |
 |-----------------------------------------------------|--------|
-| Dashboard (Tableau Public or Power BI)              | [link] |
+| Dashboard (Tableau Public or Power BI)              | [https://public.tableau.com:9443/views/FinalPresentationBreakdown/FinalPresentation?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link] |
 | Recorded technical presentation (YouTube, unlisted) | [(https://youtu.be/fZ0KPJGxJ-E)] |
 | This repository                                     | [link] |
 
