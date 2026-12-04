@@ -32,8 +32,8 @@ Never commit API keys. Keep them in a .Renviron file in this folder (already in 
 | Member | What I built | Portfolio project entry |
 |------------------------|------------------------|------------------------|
 | [Aashna Bhargava] | [Helped create the code for the age for each contestant at the start of the season, as well as worked on the age visuals for the winners and total contestants and worked on the Readme] | [<https://USERNAME.github.io/portfolio/#>...] |
-| [First Last] | [ ] | [ ] |
-| [First Last] | [ ] | [ ] |
+| [Olivia Smith] | [Created 3 visualzations answering 2 subquestions- "Does Dance Style Impact Score" and "Do Certain Pros Place Consistently?", uploaded all images into Tableau to complile storyboard, assisted in the slide deck for the main presentation and technical presentation, helped with key insights, Why the question is worth studying, data sources used, and assisted in stats from season 35, putting the data sources into the README] | [ ] |
+| [Katie Sanuk] | [All mainline R code building (acquiring, cleaning, transforming, validating, and merging across Seasons 1–35), Average Placement Percentile by Profession visualization, Finish Tier Distribution by Profession visualization, Athlete Performance Across Olympic Years visualization, Actor Finish Tier Breakdown by Age Bracket visualization, Athlete Sub-Group Performance by Sport visualization, technical presentation covering acquisition methods and R data cleaning/transformation/merging/validation, contributing to the project README, and building the in-class presentation slides for project relevance, key insights, and Season 35 predictions. ] | [ ] |
 
 Each member adds this project to their own portfolio site, in their own words, with a link back to this repository and the dashboard, and updates the Skills section of their portfolio and of their `business_intelligence` README with skills they used in this project.
 
