@@ -3,20 +3,6 @@
 ISA 401 Final Project, Fall 2026, Team 3, Section A
 
 ```{=html}
-<!--
-How to use this template (delete this comment block once your team is set up):
-
-1. One teammate clicks "Use this template" > "Create a new repository" on GitHub.
-   Owner: that teammate. Name: something descriptive (for example, ohio-housing-affordability).
-   Visibility: Public.
-2. That teammate opens Settings > Collaborators and adds every other team member.
-3. Every team member clones the new repository in GitHub Desktop (File > Clone repository)
-   to M:\isa401\ and opens project.Rproj in RStudio.
-4. Replace every [bracketed] placeholder below. Keep the headings: they follow the
-   Project page on Canvas, and this README is the index of your final submission.
-
-Never commit API keys. Keep them in a .Renviron file in this folder (already in .gitignore).
--->
 ```
 
 ## Submission
@@ -25,13 +11,12 @@ Never commit API keys. Keep them in a .Renviron file in this folder (already in 
 |-----------------------------------------------------|--------|
 | Dashboard (Tableau Public or Power BI)              | [https://public.tableau.com/app/profile/olivia.smith3455/viz/shared/4KGY7BGC9] |
 | Recorded technical presentation (YouTube, unlisted) | [(https://youtu.be/fZ0KPJGxJ-E)] |
-| This repository                                     | [link] |
 
 ## Team
 
 | Member | What I built | Portfolio project entry |
 |------------------------|------------------------|------------------------|
-| [Aashna Bhargava] | [Helped create the code for the age for each contestant at the start of the season, as well as worked on the age visuals for the winners and total contestants and worked on the Readme] | [<https://USERNAME.github.io/portfolio/#>...] |
+| [Aashna Bhargava] | Helped create the code for the age for each contestant at the start of the season, as well as worked on the age visuals for the winners and total contestants and worked on the README. I also helped on the slides for our in-class presentation with the research question, the sub-questions, importance and relevance, as well as the concluding thoughts. For the technical presentation, I did the Novelty of the project, and talked in depth and wrote about the challanges and limitations we encountered. I also helped us create the public Tableau link, and double checked our work to make sure it was all correct. I also edited the video for our tactical presentation and uploaded it to youtube. | [https://github.com/aashbhar/portfolio] |
 | [Olivia Smith] | [Created 3 visualzations answering 2 subquestions- "Does Dance Style Impact Score" and "Do Certain Pros Place Consistently?", uploaded all images into Tableau to complile storyboard, assisted in the slide deck for the main presentation and technical presentation, helped with key insights, Why the question is worth studying, data sources used, and assisted in stats from season 35, putting the data sources into the README] | [ ] |
 | [Katie Sanuk] | [All mainline R code building (acquiring, cleaning, transforming, validating, and merging across Seasons 1–35), Average Placement Percentile by Profession visualization, Finish Tier Distribution by Profession visualization, Athlete Performance Across Olympic Years visualization, Actor Finish Tier Breakdown by Age Bracket visualization, Athlete Sub-Group Performance by Sport visualization, technical presentation covering acquisition methods and R data cleaning/transformation/merging/validation, contributing to the project README, and building the in-class presentation slides for project relevance, key insights, and Season 35 predictions. ] | [ ] |
 
