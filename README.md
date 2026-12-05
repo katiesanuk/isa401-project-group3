@@ -44,7 +44,7 @@ At least three real-world sources, collected with at least two methods (web scra
 |---------------|---------------|---------------|---------------|---------------|
 | [Wikipedia — Dancing with the Stars (U.S.) Season Cast Tables (Seasons 1–35)] | [[https://en.wikipedia.org/wiki/Dancing_with_the_Stars\_(American_TV_series)\_season_1](through%20_season_35)] | [web scraping ] | [One celebrity contestant in one season (dwts_casts.csv)] | `isa401-project-group3/DWTS.Rmd` |
 | [Wikipedia — Dancing with the Stars (U.S.) Season Weekly Scoring Tables (Seasons 1–35)] | [[https://en.wikipedia.org/wiki/Dancing_with_the_Stars\_(American_TV_series)\_season_1](through%20_season_35)] | [web scraping ] | [One dance performance/score entry for a couple in a given week and season (dwts_weekly.csv) ] | `isa401-project-group3/DWTS.Rmd` |
-| [Wikipedia — Individual Contestant Biography Pages (Infoboxes)] | [<https://en.wikipedia.org/wiki/Trista_Sutter>] | [web scraping ] | [Season 1 celebrity contestant's hometown (from) and age at season premiere (season_1_full) ] | [(data/processed/dwts_cast_and age_andbirthplace.Rmd)] |
+| [Wikipedia — Individual Contestant Biography Pages (Infoboxes)] | [<https://en.wikipedia.org/wiki/Trista_Sutter>] | [web scraping ] | [Season 1 celebrity contestant's hometown (from) and age at season premiere (season_1_full) ] | [`data/processed/dwts_cast_and age_andbirthplace.Rmd`|
 | [Wikipedia — MediaWiki Action API (`opensearch` module)] | [<https://en.wikipedia.org/w/api.php?action=opensearch>] | [REST API (`httr` + `jsonlite`)] | [One fallback search query returning the top matching Wikipedia article URL when a direct celebrity URL slug fails] | `isa401-project-group3/DWTS.Rmd` |
 
 ## Pipeline
