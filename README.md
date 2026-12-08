@@ -9,7 +9,7 @@ ISA 401 Final Project, Fall 2026, Team 3, Section A
 
 | Item                                                | Link   |
 |-----------------------------------------------------|--------|
-| Dashboard (Tableau Public or Power BI)              | [https://public.tableau.com/app/profile/olivia.smith3455/viz/shared/4KGY7BGC9] |
+| Dashboard (Tableau Public or Power BI)              | [https://public.tableau.com/app/profile/olivia.smith3455/viz/FinalPresentationBreakdown/FinalPresentation?publish=yes] |
 | Recorded technical presentation (YouTube, unlisted) | [(https://youtu.be/fZ0KPJGxJ-E)] |
 
 ## Team
